@@ -18,7 +18,7 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-validation</artifactId>
-            <version>3.4.1-SNAPSHOT</version>
+            <version>3.5.11</version>
             <exclusions>
                 <exclusion>
                     <groupId>ch.qos.logback</groupId>

@@ -8,6 +8,7 @@ target/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+.idea/cvs.xml
 *.iws
 *.iml
 *.ipr
@@ -30,6 +31,9 @@ target/
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
+
+!**/src/main/java/com/dssid/dev/Main.java
+!**/src/main/java/com/dssid/dev/test
 
 ### VS Code ###
 .vscode/

@@ -12,7 +12,9 @@ public interface JPRepository<T, ID> {
 
     T findById(ID id);
 
+    boolean existsById(ID id);
+
     T update(T entity, ID id);
 
-    void delete(ID id);
+    void deleteById(ID id);
 }
